@@ -45,6 +45,5 @@ int main()
         printf("Largest = %d\n", largest);
         printf("Negative numbers = %d\n", negative);
     }
-
-    return 0;
+      return 0;
 }
